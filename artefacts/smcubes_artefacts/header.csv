@@ -1,0 +1,132 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_18.00.a.dp_X0010,F_18.00.a.dp,X,0010,Gross carrying amount/Nominal amount,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_X0020,F_18.00.a.dp,X,0020,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_X0030,F_18.00.a.dp,X,0030,Not past due or Past due <= 30 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_X0055,F_18.00.a.dp,X,0055,Past due > 30 days <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_X0060,F_18.00.a.dp,X,0060,Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_X0070,F_18.00.a.dp,X,0070,Unlikely to pay that are not past-due or past-due <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0010,F_18.00.a.dp,Y,0010,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0020,F_18.00.a.dp,Y,0020,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0030,F_18.00.a.dp,Y,0030,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0040,F_18.00.a.dp,Y,0040,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0050,F_18.00.a.dp,Y,0050,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0060,F_18.00.a.dp,Y,0060,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0070,F_18.00.a.dp,Y,0070,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0080,F_18.00.a.dp,Y,0080,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0090,F_18.00.a.dp,Y,0090,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0100,F_18.00.a.dp,Y,0100,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0110,F_18.00.a.dp,Y,0110,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0120,F_18.00.a.dp,Y,0120,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0130,F_18.00.a.dp,Y,0130,Of which: Small and Medium-sized Enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0140,F_18.00.a.dp,Y,0140,Of which: Loans collateralised by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0150,F_18.00.a.dp,Y,0150,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0160,F_18.00.a.dp,Y,0160,Of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0170,F_18.00.a.dp,Y,0170,Of which: Credit for consumption,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0180,F_18.00.a.dp,Y,0180,DEBT INSTRUMENTS AT COST OR AT AMORTISED COST,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0181,F_18.00.a.dp,Y,0181,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0182,F_18.00.a.dp,Y,0182,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0183,F_18.00.a.dp,Y,0183,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0184,F_18.00.a.dp,Y,0184,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0185,F_18.00.a.dp,Y,0185,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0186,F_18.00.a.dp,Y,0186,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0191,F_18.00.a.dp,Y,0191,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0192,F_18.00.a.dp,Y,0192,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0193,F_18.00.a.dp,Y,0193,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0194,F_18.00.a.dp,Y,0194,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0195,F_18.00.a.dp,Y,0195,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0196,F_18.00.a.dp,Y,0196,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0197,F_18.00.a.dp,Y,0197,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0201,F_18.00.a.dp,Y,0201,DEBT INSTRUMENTS AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME OR THROUGH EQUITY SUBJECT TO IMPAIRMENT,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0211,F_18.00.a.dp,Y,0211,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0212,F_18.00.a.dp,Y,0212,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0213,F_18.00.a.dp,Y,0213,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0214,F_18.00.a.dp,Y,0214,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0215,F_18.00.a.dp,Y,0215,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0216,F_18.00.a.dp,Y,0216,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0221,F_18.00.a.dp,Y,0221,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0222,F_18.00.a.dp,Y,0222,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0223,F_18.00.a.dp,Y,0223,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0224,F_18.00.a.dp,Y,0224,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0225,F_18.00.a.dp,Y,0225,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0226,F_18.00.a.dp,Y,0226,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0227,F_18.00.a.dp,Y,0227,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0231,F_18.00.a.dp,Y,0231,"DEBT INSTRUMENTS AT STRICT LOCOM, OR FAIR VALUE THROUGH PROFIT OR LOSS OR THROUGH EQUITY NOT SUBJECT TO IMPAIRMENT",2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0330,F_18.00.a.dp,Y,0330,DEBT INSTRUMENTS OTHER THAN HELD FOR TRADING OR TRADING,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a.dp_Y0335,F_18.00.a.dp,Y,0335,DEBT INSTRUMENTS HELD FOR SALE,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0010,F_18.00.a,X,0010,Gross carrying amount/Nominal amount,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0020,F_18.00.a,X,0020,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0030,F_18.00.a,X,0030,Not past due or Past due <= 30 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0055,F_18.00.a,X,0055,Past due > 30 days <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0056,F_18.00.a,X,0056,Of which: Instruments without significant increase in credit risk since initial recognition (Stage 1),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0057,F_18.00.a,X,0057,Of which: Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0058,F_18.00.a,X,0058,Of which: purchased or originated credit-impaired financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0060,F_18.00.a,X,0060,Non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0070,F_18.00.a,X,0070,Unlikely to pay that are not past-due or past-due <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0080,F_18.00.a,X,0080,Past due > 90 days <= 180 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0090,F_18.00.a,X,0090,Past due > 180 days <= 1 year,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0101,F_18.00.a,X,0101,Past due > 1 year <= 2 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0102,F_18.00.a,X,0102,Past due > 2 years <= 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0106,F_18.00.a,X,0106,Past due > 5 years <= 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0107,F_18.00.a,X,0107,Past due > 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0109,F_18.00.a,X,0109,Of which: Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0110,F_18.00.a,X,0110,Of which: defaulted,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0121,F_18.00.a,X,0121,Of which: Credit-impaired instruments (Stage 3),2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0122,F_18.00.a,X,0122,Of which: impaired,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_X0900,F_18.00.a,X,0900,Of which: purchased or originated credit-impaired financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0005,F_18.00.a,Y,0005,Cash balances at central banks and other demand deposits,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0010,F_18.00.a,Y,0010,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0020,F_18.00.a,Y,0020,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0030,F_18.00.a,Y,0030,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0040,F_18.00.a,Y,0040,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0050,F_18.00.a,Y,0050,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0060,F_18.00.a,Y,0060,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0070,F_18.00.a,Y,0070,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0080,F_18.00.a,Y,0080,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0090,F_18.00.a,Y,0090,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0100,F_18.00.a,Y,0100,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0110,F_18.00.a,Y,0110,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0120,F_18.00.a,Y,0120,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0130,F_18.00.a,Y,0130,Of which: Small and Medium-sized Enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0140,F_18.00.a,Y,0140,Of which: Loans collateralised by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0150,F_18.00.a,Y,0150,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0160,F_18.00.a,Y,0160,Of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0170,F_18.00.a,Y,0170,Of which: Credit for consumption,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0180,F_18.00.a,Y,0180,DEBT INSTRUMENTS AT COST OR AT AMORTISED COST,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0181,F_18.00.a,Y,0181,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0182,F_18.00.a,Y,0182,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0183,F_18.00.a,Y,0183,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0184,F_18.00.a,Y,0184,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0185,F_18.00.a,Y,0185,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0186,F_18.00.a,Y,0186,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0191,F_18.00.a,Y,0191,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0192,F_18.00.a,Y,0192,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0193,F_18.00.a,Y,0193,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0194,F_18.00.a,Y,0194,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0195,F_18.00.a,Y,0195,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0196,F_18.00.a,Y,0196,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0197,F_18.00.a,Y,0197,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0201,F_18.00.a,Y,0201,DEBT INSTRUMENTS AT FAIR VALUE THROUGH OTHER COMPREHENSIVE INCOME OR THROUGH EQUITY SUBJECT TO IMPAIRMENT,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0211,F_18.00.a,Y,0211,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0212,F_18.00.a,Y,0212,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0213,F_18.00.a,Y,0213,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0214,F_18.00.a,Y,0214,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0215,F_18.00.a,Y,0215,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0216,F_18.00.a,Y,0216,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0221,F_18.00.a,Y,0221,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0222,F_18.00.a,Y,0222,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0223,F_18.00.a,Y,0223,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0224,F_18.00.a,Y,0224,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0225,F_18.00.a,Y,0225,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0226,F_18.00.a,Y,0226,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0227,F_18.00.a,Y,0227,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0231,F_18.00.a,Y,0231,"DEBT INSTRUMENTS AT STRICT LOCOM, OR FAIR VALUE THROUGH PROFIT OR LOSS OR THROUGH EQUITY NOT SUBJECT TO IMPAIRMENT",2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0330,F_18.00.a,Y,0330,DEBT INSTRUMENTS OTHER THAN HELD FOR TRADING OR TRADING,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0335,F_18.00.a,Y,0335,DEBT INSTRUMENTS HELD FOR SALE,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0900,F_18.00.a,Y,0900,Of which: Small and Medium-sized Enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0903,F_18.00.a,Y,0903,Of which: Loans collateralised by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0910,F_18.00.a,Y,0910,Of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0913,F_18.00.a,Y,0913,Of which: Credit for consumption,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0920,F_18.00.a,Y,0920,Of which: Small and Medium-sized Enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0923,F_18.00.a,Y,0923,Of which: Loans collateralised by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0930,F_18.00.a,Y,0930,Of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.00.a_Y0933,F_18.00.a,Y,0933,Of which: Credit for consumption,2026-03-01,9999-12-31
